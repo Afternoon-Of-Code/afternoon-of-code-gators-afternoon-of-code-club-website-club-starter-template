@@ -1,9 +1,16 @@
 ---js
 const eleventyNavigation = {
-	key: "About",
+	key: "Contact Us",
 	order: 3
 };
 ---
-# About
+# WIBE
+We are Wibe Club at Allegheny College. We aim to provide academic cupport for all women in Business amd Economics in order to further success! 
 
-I am a person that writes stuff.
+
+## Contact
+Instagram: <a href="https://instagram.com/alleghenywibe" target="_blank">alleghenywibe</a>
+
+Email: wibe@allegheny.edu
+
+LinkedIn: Women in Business and Economics
